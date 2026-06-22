@@ -1,0 +1,5 @@
+time,signal,diff,orders,cash,positions,reason
+09:01:00,SELL_CALL_BUY_PUT_BUY_FUTURES,0.4,3,9999640.4,"{'KOSPI200_CALL': -1, 'KOSPI200_PUT': 1, 'KOSPI200_FUTURES': 1}",call-put side is expensive
+09:02:00,HOLD,-0.1,0,9999640.4,"{'KOSPI200_CALL': -1, 'KOSPI200_PUT': 1, 'KOSPI200_FUTURES': 1}",within threshold
+09:03:00,HOLD,0.0,0,9999640.4,"{'KOSPI200_CALL': -1, 'KOSPI200_PUT': 1, 'KOSPI200_FUTURES': 1}",within threshold
+09:04:00,HOLD,-0.2,0,9999640.4,"{'KOSPI200_CALL': -1, 'KOSPI200_PUT': 1, 'KOSPI200_FUTURES': 1}",within threshold

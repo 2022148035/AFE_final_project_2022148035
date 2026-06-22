@@ -1,0 +1,480 @@
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.
+AI Assisted Financial Engineering Final Project Dataset
+
+Financial engineering connects market data, risk management, and algorithmic trading.
+A trading system receives prices, parses messages, creates signals, and evaluates performance.
+The KIS-compatible system in this project uses safe mock data because real account access was limited.
+Put-call parity compares futures, call options, put options, and strike price.
+When the parity deviation is large, the strategy creates simulated buy and sell orders.
+Backtesting records each signal, order count, cash balance, and position change.
+
+A GPT style language model predicts the next token from previous tokens.
+The tokenizer converts text into integer tokens.
+Token embedding and positional embedding create vector representations.
+Causal self attention prevents the model from seeing future tokens.
+Transformer blocks combine attention, layer normalization, and MLP layers.
+Training minimizes cross entropy loss for next-token prediction.
+Generation repeatedly samples the next token from the model output.

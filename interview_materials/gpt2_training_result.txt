@@ -1,0 +1,15 @@
+GPT 2.0 Training Result
+
+Dataset: gpt2_from_scratch/datasets/financial_engineering_dataset.txt
+This dataset is a financial-engineering text dataset, not tiny Shakespeare.
+
+Training steps: 20
+Initial loss: 3.8146
+Final loss: 3.5858
+
+Prompt:
+Financial 
+
+Generated text:
+Financial  aesand.
+ kBkg.adakxt kGgafkeeA-moodadrs
